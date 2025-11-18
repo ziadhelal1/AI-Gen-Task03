@@ -1,0 +1,24 @@
+.image-generator-container { padding: 30px; min-height: 600px; background: #121212; color: #e0e0e0; }
+
+.prompt-section textarea {
+  background: #1a1a1a;
+  border: 2px solid #333;
+  color: #ccc;
+}
+
+.generate-button {
+  background: #00ffea;
+  color: #121212;
+  transition: all 0.3s;
+}
+
+.generate-button:hover:not(:disabled) {
+  box-shadow: 0 0 15px #00ffea;
+  transform: translateY(-2px);
+}
+
+.generated-image { border-radius: 12px; box-shadow: 0 0 20px #00ffea; transition: transform 0.3s; }
+.generated-image:hover { transform: scale(1.03); }
+
+.success-message { background: #003300; color: #00ff66; border-left: 4px solid #00ff66; }
+.error-message { background: #330000; color: #ff0033; border-left: 4px solid #ff0033; }

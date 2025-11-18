@@ -1,0 +1,70 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #121212;
+  color: #e0e0e0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.App-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.App-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #00ffea;
+  text-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea;
+  transition: text-shadow 0.3s;
+}
+
+.App-header p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+  color: #aaa;
+}
+
+.tab-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tab-button {
+  padding: 12px 28px;
+  font-size: 1rem;
+  border: 1px solid #444;
+  border-radius: 30px;
+  background: #1a1a1a;
+  color: #ccc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 234, 0.2);
+}
+
+.tab-button:hover {
+  color: #00ffea;
+  box-shadow: 0 0 15px #00ffea;
+  transform: translateY(-2px);
+}
+
+.tab-button.active {
+  background: #00ffea;
+  color: #121212;
+  font-weight: bold;
+  box-shadow: 0 0 20px #00ffea;
+}
+
+.content-container {
+  width: 100%;
+  max-width: 800px;
+  background: #1a1a1a;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 255, 234, 0.2);
+  overflow: hidden;
+  transition: all 0.3s;
+}

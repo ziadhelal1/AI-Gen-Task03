@@ -1,0 +1,58 @@
+.finetune-container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #121212;
+  color: #e0e0e0;
+}
+
+.finetune-header h2 { color: #00ffea; }
+.finetune-header p { color: #aaa; }
+
+.steps-indicator { display: flex; justify-content: center; gap: 20px; margin-bottom: 40px; }
+
+.step-number {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  color: #ccc;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(0,255,234,0.2);
+  transition: all 0.3s;
+}
+
+.step.active .step-number {
+  background: #00ffea;
+  color: #121212;
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #00ffea;
+}
+
+.step-content {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 2px 15px rgba(0, 255, 234, 0.2);
+  margin-bottom: 30px;
+  animation: neonFade 0.5s ease;
+}
+
+@keyframes neonFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.training-example { background: #1a1a1a; border-left: 4px solid #00ffea; color: #ccc; }
+.message-item.system { background: #003333; color: #00ffe0; }
+.message-item.user { background: #330033; color: #ff00ff; }
+.message-item.assistant { background: #003300; color: #00ff66; }
+
+.action-button {
+  background: #00ffea;
+  color: #121212;
+  transition: all 0.3s;
+}
+
+.action-button:hover { transform: translateY(-2px); box-shadow: 0 0 20px #00ffea; }
+.action-button.secondary { background: #1a1a1a; color: #ccc; }
